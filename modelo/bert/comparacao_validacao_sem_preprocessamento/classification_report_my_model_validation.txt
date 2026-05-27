@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+       LOCAL     0.8000    0.7733    0.7864       419
+      PESSOA     0.8166    0.8773    0.8459       269
+
+   micro avg     0.8069    0.8140    0.8104       688
+   macro avg     0.8083    0.8253    0.8161       688
+weighted avg     0.8065    0.8140    0.8097       688

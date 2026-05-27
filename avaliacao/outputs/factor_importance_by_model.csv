@@ -1,0 +1,7 @@
+model,factor,aggregated_importance
+OLS,learning_rate,0.01465513284495992
+OLS,epochs,0.012984219705862377
+LassoCV,learning_rate,0.013897431474637397
+LassoCV,epochs,0.012226518335539862
+RidgeCV,learning_rate,0.014275188158141461
+RidgeCV,epochs,0.012647594624266992

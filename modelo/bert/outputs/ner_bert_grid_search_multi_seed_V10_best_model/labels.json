@@ -1,0 +1,23 @@
+{
+  "labels": [
+    "O",
+    "B-LOCAL",
+    "B-PESSOA",
+    "I-LOCAL",
+    "I-PESSOA"
+  ],
+  "label2id": {
+    "O": 0,
+    "B-LOCAL": 1,
+    "B-PESSOA": 2,
+    "I-LOCAL": 3,
+    "I-PESSOA": 4
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-LOCAL",
+    "2": "B-PESSOA",
+    "3": "I-LOCAL",
+    "4": "I-PESSOA"
+  }
+}

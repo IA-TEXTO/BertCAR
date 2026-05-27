@@ -1,0 +1,53 @@
+{
+  "config_name": "lr_8.8e-05_wd_0.01_bs_8_ep_100_wr_0.15",
+  "learning_rate": 8.8e-05,
+  "weight_decay": 0.01,
+  "train_batch_size": 8,
+  "eval_batch_size": 8,
+  "epochs": 100,
+  "warmup_ratio": 0.15,
+  "num_seeds": 2,
+  "seeds": [
+    42,
+    123
+  ],
+  "validation": {
+    "loss_mean": 0.19096344709396362,
+    "loss_std": 0.004103809595108032,
+    "precision_mean": 0.7891922852786448,
+    "precision_std": 0.01772414123432353,
+    "recall_mean": 0.8117732558139534,
+    "recall_std": 0.0021802325581395388,
+    "f1_mean": 0.8002453018033275,
+    "f1_std": 0.010174379817511847,
+    "f1_min": 0.7900709219858157,
+    "f1_max": 0.8104196816208394,
+    "accuracy_mean": 0.9801949398589797,
+    "accuracy_std": 0.0010369141435089269
+  },
+  "best_individual_run": {
+    "run_name": "config_003_seed_42",
+    "seed": 42,
+    "validation": {
+      "loss": 0.1868596374988556,
+      "precision": 0.8069164265129684,
+      "recall": 0.813953488372093,
+      "f1": 0.8104196816208394,
+      "accuracy": 0.9812318540024886
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.8,
+        "recall": 0.7732696897374701,
+        "f1": 0.7864077669902914,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.8166089965397924,
+        "recall": 0.8773234200743495,
+        "f1": 0.8458781362007168,
+        "support": 269
+      }
+    }
+  }
+}

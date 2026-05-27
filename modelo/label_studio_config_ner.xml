@@ -1,0 +1,6 @@
+<View>
+  <Labels name="label" toName="text">
+    <Label value="PESSOA" background="#f97316"/>
+  </Labels>
+  <Text name="text" value="$text"/>
+</View>

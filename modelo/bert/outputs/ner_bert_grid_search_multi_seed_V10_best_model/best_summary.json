@@ -1,0 +1,144 @@
+{
+  "selection_criterion": "Maior média de validation_f1 entre as seeds",
+  "gpu_usada": "NVIDIA GeForce RTX 5070",
+  "seeds_testadas": [
+    42,
+    123
+  ],
+  "best_config_summary": {
+    "config_name": "lr_8.8e-05_wd_0.01_bs_8_ep_100_wr_0.15",
+    "learning_rate": 8.8e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 100,
+    "warmup_ratio": 0.15,
+    "num_seeds": 2,
+    "seeds": [
+      42,
+      123
+    ],
+    "validation": {
+      "loss_mean": 0.19096344709396362,
+      "loss_std": 0.004103809595108032,
+      "precision_mean": 0.7891922852786448,
+      "precision_std": 0.01772414123432353,
+      "recall_mean": 0.8117732558139534,
+      "recall_std": 0.0021802325581395388,
+      "f1_mean": 0.8002453018033275,
+      "f1_std": 0.010174379817511847,
+      "f1_min": 0.7900709219858157,
+      "f1_max": 0.8104196816208394,
+      "accuracy_mean": 0.9801949398589797,
+      "accuracy_std": 0.0010369141435089269
+    },
+    "best_individual_run": {
+      "run_name": "config_003_seed_42",
+      "seed": 42,
+      "validation": {
+        "loss": 0.1868596374988556,
+        "precision": 0.8069164265129684,
+        "recall": 0.813953488372093,
+        "f1": 0.8104196816208394,
+        "accuracy": 0.9812318540024886
+      },
+      "validation_per_entity": {
+        "LOCAL": {
+          "precision": 0.8,
+          "recall": 0.7732696897374701,
+          "f1": 0.7864077669902914,
+          "support": 419
+        },
+        "PESSOA": {
+          "precision": 0.8166089965397924,
+          "recall": 0.8773234200743495,
+          "f1": 0.8458781362007168,
+          "support": 269
+        }
+      }
+    }
+  },
+  "best_global_individual_run": {
+    "run_name": "config_003_seed_42",
+    "config_name": "lr_8.8e-05_wd_0.01_bs_8_ep_100_wr_0.15",
+    "seed": 42,
+    "learning_rate": 8.8e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 100,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.1868596374988556,
+      "precision": 0.8069164265129684,
+      "recall": 0.813953488372093,
+      "f1": 0.8104196816208394,
+      "accuracy": 0.9812318540024886
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.8,
+        "recall": 0.7732696897374701,
+        "f1": 0.7864077669902914,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.8166089965397924,
+        "recall": 0.8773234200743495,
+        "f1": 0.8458781362007168,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_003_seed_42/checkpoint-18786"
+  },
+  "final_results": {
+    "validation": {
+      "overall": {
+        "loss": 0.1868596374988556,
+        "precision": 0.8069164265129684,
+        "recall": 0.813953488372093,
+        "f1": 0.8104196816208394,
+        "accuracy": 0.9812318540024886
+      },
+      "per_entity": {
+        "LOCAL": {
+          "precision": 0.8,
+          "recall": 0.7732696897374701,
+          "f1": 0.7864077669902914,
+          "support": 419
+        },
+        "PESSOA": {
+          "precision": 0.8166089965397924,
+          "recall": 0.8773234200743495,
+          "f1": 0.8458781362007168,
+          "support": 269
+        }
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n       LOCAL     0.8000    0.7733    0.7864       419\n      PESSOA     0.8166    0.8773    0.8459       269\n\n   micro avg     0.8069    0.8140    0.8104       688\n   macro avg     0.8083    0.8253    0.8161       688\nweighted avg     0.8065    0.8140    0.8097       688\n"
+    },
+    "test": {
+      "overall": {
+        "loss": 0.339489609003067,
+        "precision": 0.7513283740701382,
+        "recall": 0.7676438653637351,
+        "f1": 0.7593984962406014,
+        "accuracy": 0.959436683021836
+      },
+      "per_entity": {
+        "LOCAL": {
+          "precision": 0.7158119658119658,
+          "recall": 0.7330415754923414,
+          "f1": 0.7243243243243243,
+          "support": 457
+        },
+        "PESSOA": {
+          "precision": 0.7864693446088795,
+          "recall": 0.8017241379310345,
+          "f1": 0.7940234791889007,
+          "support": 464
+        }
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n       LOCAL     0.7158    0.7330    0.7243       457\n      PESSOA     0.7865    0.8017    0.7940       464\n\n   micro avg     0.7513    0.7676    0.7594       921\n   macro avg     0.7511    0.7674    0.7592       921\nweighted avg     0.7514    0.7676    0.7594       921\n"
+    }
+  }
+}

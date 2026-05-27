@@ -1,0 +1,266 @@
+[
+  {
+    "run_name": "config_003_seed_42",
+    "config_name": "lr_8.8e-05_wd_0.01_bs_8_ep_100_wr_0.15",
+    "seed": 42,
+    "learning_rate": 8.8e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 100,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.1868596374988556,
+      "precision": 0.8069164265129684,
+      "recall": 0.813953488372093,
+      "f1": 0.8104196816208394,
+      "accuracy": 0.9812318540024886
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.8,
+        "recall": 0.7732696897374701,
+        "f1": 0.7864077669902914,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.8166089965397924,
+        "recall": 0.8773234200743495,
+        "f1": 0.8458781362007168,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_003_seed_42/checkpoint-18786"
+  },
+  {
+    "run_name": "config_002_seed_42",
+    "config_name": "lr_8.4e-05_wd_0.01_bs_8_ep_105_wr_0.15",
+    "seed": 42,
+    "learning_rate": 8.4e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 105,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.202644482254982,
+      "precision": 0.7835926449787836,
+      "recall": 0.8052325581395349,
+      "f1": 0.7942652329749104,
+      "accuracy": 0.9792617171298217
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.7745803357314148,
+        "recall": 0.7708830548926014,
+        "f1": 0.7727272727272727,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.7965517241379311,
+        "recall": 0.8587360594795539,
+        "f1": 0.8264758497316637,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_002_seed_42/checkpoint-20604"
+  },
+  {
+    "run_name": "config_004_seed_42",
+    "config_name": "lr_8.8e-05_wd_0.01_bs_8_ep_105_wr_0.15",
+    "seed": 42,
+    "learning_rate": 8.8e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 105,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.1853250414133072,
+      "precision": 0.7737931034482759,
+      "recall": 0.815406976744186,
+      "f1": 0.7940552016985138,
+      "accuracy": 0.9791925895202543
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.775175644028103,
+        "recall": 0.7899761336515513,
+        "f1": 0.7825059101654848,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.7718120805369127,
+        "recall": 0.8550185873605948,
+        "f1": 0.8112874779541446,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_004_seed_42/checkpoint-17776"
+  },
+  {
+    "run_name": "config_001_seed_123",
+    "config_name": "lr_8.4e-05_wd_0.01_bs_8_ep_100_wr_0.15",
+    "seed": 123,
+    "learning_rate": 8.4e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 100,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.16223764419555664,
+      "precision": 0.7887931034482759,
+      "recall": 0.7979651162790697,
+      "f1": 0.7933526011560694,
+      "accuracy": 0.9789852066915526
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.7892156862745098,
+        "recall": 0.7684964200477327,
+        "f1": 0.7787182587666263,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.7881944444444444,
+        "recall": 0.8438661710037175,
+        "f1": 0.8150807899461401,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_001_seed_123/checkpoint-10706"
+  },
+  {
+    "run_name": "config_004_seed_123",
+    "config_name": "lr_8.8e-05_wd_0.01_bs_8_ep_105_wr_0.15",
+    "seed": 123,
+    "learning_rate": 8.8e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 105,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.2143687754869461,
+      "precision": 0.7821782178217822,
+      "recall": 0.8037790697674418,
+      "f1": 0.792831541218638,
+      "accuracy": 0.9790543343011199
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.7814726840855107,
+        "recall": 0.7852028639618138,
+        "f1": 0.7833333333333333,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.7832167832167832,
+        "recall": 0.8327137546468402,
+        "f1": 0.8072072072072071,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_004_seed_123/checkpoint-21008"
+  },
+  {
+    "run_name": "config_001_seed_42",
+    "config_name": "lr_8.4e-05_wd_0.01_bs_8_ep_100_wr_0.15",
+    "seed": 42,
+    "learning_rate": 8.4e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 100,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.19917309284210205,
+      "precision": 0.7751396648044693,
+      "recall": 0.8066860465116279,
+      "f1": 0.7905982905982906,
+      "accuracy": 0.9795036637633071
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.7637231503579952,
+        "recall": 0.7637231503579952,
+        "f1": 0.7637231503579951,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.7912457912457912,
+        "recall": 0.8736059479553904,
+        "f1": 0.8303886925795052,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_001_seed_42/checkpoint-17170"
+  },
+  {
+    "run_name": "config_002_seed_123",
+    "config_name": "lr_8.4e-05_wd_0.01_bs_8_ep_105_wr_0.15",
+    "seed": 123,
+    "learning_rate": 8.4e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 105,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.1897001713514328,
+      "precision": 0.7663934426229508,
+      "recall": 0.815406976744186,
+      "f1": 0.7901408450704226,
+      "accuracy": 0.9792271533250381
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.7609195402298851,
+        "recall": 0.7899761336515513,
+        "f1": 0.775175644028103,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.7744107744107744,
+        "recall": 0.8550185873605948,
+        "f1": 0.8127208480565371,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_002_seed_123/checkpoint-16160"
+  },
+  {
+    "run_name": "config_003_seed_123",
+    "config_name": "lr_8.8e-05_wd_0.01_bs_8_ep_100_wr_0.15",
+    "seed": 123,
+    "learning_rate": 8.8e-05,
+    "weight_decay": 0.01,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "epochs": 100,
+    "warmup_ratio": 0.15,
+    "validation": {
+      "loss": 0.19506725668907166,
+      "precision": 0.7714681440443213,
+      "recall": 0.809593023255814,
+      "f1": 0.7900709219858157,
+      "accuracy": 0.9791580257154707
+    },
+    "validation_per_entity": {
+      "LOCAL": {
+        "precision": 0.7688679245283019,
+        "recall": 0.7780429594272077,
+        "f1": 0.7734282325029656,
+        "support": 419
+      },
+      "PESSOA": {
+        "precision": 0.7751677852348994,
+        "recall": 0.8587360594795539,
+        "f1": 0.8148148148148149,
+        "support": 269
+      }
+    },
+    "best_checkpoint_path_inside_run": "modelo/bert/outputs/ner_bert_grid_search_multi_seed_V10/_temp_runs/config_003_seed_123/checkpoint-15352"
+  }
+]

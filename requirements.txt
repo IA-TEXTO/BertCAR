@@ -1,0 +1,9 @@
+transformers>=4.39.0
+datasets>=2.18.0
+evaluate>=0.4.1
+seqeval>=1.2.2
+scikit-learn>=1.4.0
+torch>=2.1.0
+accelerate>=0.27.0
+numpy>=1.26.0
+optuna

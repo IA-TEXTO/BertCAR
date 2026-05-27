@@ -1,0 +1,3 @@
+factor,total_points,mean_rank,selected_for_refinement
+learning_rate,9.0,1.0,yes
+epochs,6.0,2.0,yes

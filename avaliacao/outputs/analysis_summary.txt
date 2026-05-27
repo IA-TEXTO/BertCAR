@@ -1,0 +1,25 @@
+Factor analysis using OLS, LassoCV, RidgeCV, and a voting heuristic
+Input file: data.csv
+Response: validation_f1
+
+Factors: learning_rate, epochs
+Observed levels:
+- learning_rate: [np.float64(1e-05), np.float64(5e-05)]
+- epochs: [np.int64(3), np.int64(30)]
+
+Coding:
+- each factor was coded as -1 / +1
+- models include main effects + interactions
+
+Voting summary:
+       factor  total_points  mean_rank selected_for_refinement
+learning_rate           9.0        1.0                     yes
+       epochs           6.0        2.0                     yes
+
+Recommended factors for refinement:
+- learning_rate, epochs
+
+Best observed combination:
+- learning_rate: 5e-05
+- epochs: 30.0
+- mean_validation_f1: 0.774312
